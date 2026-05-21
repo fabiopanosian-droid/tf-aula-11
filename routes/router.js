@@ -8,6 +8,7 @@ import EnvironmentController from '../app/Controllers/EnvironmentController.js';
 import Return404Controller from '../app/Controllers/Return404Controller.js';
 import userRouter from './apis/userRouter.js';
 import addressRouter from './apis/addressRouter.js';
+import courseRouter from './apis/courseRouter.js';
 
 const router = Router();
 
@@ -27,6 +28,9 @@ router.use(express.static(path.join(CONSTANTS.DIR, 'public')));
 
 /** Users */
 router.use("/users", userRouter);
+
+/** Courses - TF 11 */
+router.use("/courses", courseRouter);
 
 /** Address - TF 09 */
 router.use("/addresses", addressRouter);
